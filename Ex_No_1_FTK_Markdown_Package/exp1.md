@@ -1,4 +1,4 @@
-# Ex.No.1    FTK Imager: A Forensic Imaging Tool Overview
+# FTK Imager: A Forensic Imaging Tool Overview
 
 ## Acquiring Volatile Memory (RAM) Using FTK Imager
 <br>
@@ -13,7 +13,7 @@
 <br>
 <br>
 
-![Image 1](Images/5.jpg)
+<img src=
 
  
 <br>
@@ -24,7 +24,7 @@
   <br>
 <br>
 
-  <img width="1919" height="1016" alt="Screenshot 2025-08-30 113433" src="https://github.com/user-attachments/assets/eaa20cad-34e6-4b5b-91cc-26b38932d100" />
+  <img src="" />
 
 <br>
 <br>
@@ -51,7 +51,7 @@ A dialog box will appear where you configure where and how the memory will be sa
 <br>
 <br>
 
-![Image 1](Images/2.jpg)
+<img src=
 
  
 <br>
@@ -63,7 +63,7 @@ A dialog box will appear where you configure where and how the memory will be sa
 <br>
 
 
-![Image 1](Images/3.jpg)
+<img src=
 
 <br>
 <br>
@@ -84,7 +84,7 @@ A dialog box will appear where you configure where and how the memory will be sa
 
 <br>
 <br>
-<img width="1919" height="1016" alt="Screenshot 2025-08-30 113433" src="https://github.com/user-attachments/assets/40754729-cce8-4187-8b13-de7e0c138b26" />
+<img width="1919" height="1016" alt="" />
 
 
 <br>
@@ -103,7 +103,7 @@ A window will appear asking you to choose the source type:
 <br>
 <p align="center">
 
-<img width="1089" height="735" alt="image" src="https://github.com/user-attachments/assets/c5d507fb-7bfc-42d3-9c8f-c766fdd68589" />
+<img width="1089" height="735" alt="image" src="" />
 
 </p>
 <br>
@@ -115,7 +115,7 @@ A window will appear asking you to choose the source type:
  <br>
 <br>
 <p align="center">
-<img width="1089" height="731" alt="image" src="https://github.com/user-attachments/assets/c1a86dc8-d8c9-4d96-8622-691a6bcd8368" />
+<img width="1089" height="731" alt="image" src="" />
 
 </p>
 <br>
@@ -126,7 +126,7 @@ A window will appear asking you to choose the source type:
   <br>
 <br>
 <p align="center">
-<img width="1084" height="735" alt="image" src="https://github.com/user-attachments/assets/7871caad-5c0e-45b4-b186-1b3383ffdb73" />
+<img width="1084" height="735" alt="image" src="" />
 
 <br>
 
@@ -138,7 +138,7 @@ A window will appear asking you to choose the source type:
 <br>
 <br>
 <p align="center">
-<img width="1091" height="735" alt="image" src="https://github.com/user-attachments/assets/11927a3a-6d4b-4017-be40-1cbbfc38800a" />
+<img width="1091" height="735" alt="image" src="" />
 
 </p>
 <br>
@@ -148,7 +148,7 @@ A window will appear asking you to choose the source type:
   - Enter case details, examiner name, and description.  
   - This information is stored in the image metadata (important for documentation).
  <p align="center">
-<img src="Images/6.jpg">
+<img src=
 
 
 </p>
@@ -166,7 +166,7 @@ A window will appear asking you to choose the source type:
   <br>
   
 <p align="center">
-<img src="Images/7.jpg">
+<img src=
 </p>
 <br>
 <br>
@@ -179,9 +179,9 @@ A window will appear asking you to choose the source type:
   <br>
   <br>
   <p align="center">
- <img src="Images/8.jpg">
+ <img src="
 
-  <img src="Images/9.jpg">
+  <img src="
 
 </p>
 <br>
@@ -205,3 +205,4 @@ A window will appear asking you to choose the source type:
 
 - [FTK Imager Official Website](https://accessdata.com/product-download/ftk-imager-version-4-5)  
 - FTK Imager Documentation
+
